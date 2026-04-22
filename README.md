@@ -61,7 +61,6 @@ services:
       SPOTIFY_PUBLIC: __your_spotify_client_id__
       SPOTIFY_SECRET: __your_spotify_secret__
   mongo:
-    container_name: mongo
     image: mongo:6
     volumes:
       - ./your_spotify_db:/data/db

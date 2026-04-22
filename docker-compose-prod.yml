@@ -1,6 +1,5 @@
 services:
   app:
-    container_name: server
     restart: always
     build:
       context: .
@@ -15,7 +14,7 @@ services:
       - "8080:8080"
     environment:
       LOG_LEVEL: debug
-      API_ENDPOINT: http://127.0.0.1:8080 # This MUST be included as a valid URL in the spotify dashboard
+      API_ENDPOINT: http://127.0.0.1:8080 # This MUST be included as a valid URL in the oauth provider dashboard
       CLIENT_ENDPOINT: http://127.0.0.1:3000
       # OFFLINE_DEV_ID: true
 
@@ -29,7 +28,6 @@ services:
       - "27017:27017"
 
   web:
-    container_name: web
     restart: always
     build:
       context: .

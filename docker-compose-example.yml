@@ -1,6 +1,6 @@
 services:
   server:
-    image: yooooomi/your_spotify_server
+    image: rienafairefr/music_stats_server
     restart: always
     ports:
       - "8080:8080"
@@ -9,20 +9,22 @@ services:
     depends_on:
       - mongo
     environment:
-      API_ENDPOINT: http://127.0.0.1:8080 # This MUST be included as a valid URL in the spotify dashboard
+      API_ENDPOINT: http://127.0.0.1:8080 # This MUST be included as a valid URL in the oauth provider dashboard
       CLIENT_ENDPOINT: http://127.0.0.1:3000
+      # if using Spotify :
       SPOTIFY_PUBLIC: __your_spotify_client_id__
       SPOTIFY_SECRET: __your_spotify_secret__
+      # if using another OIDC provider, specify the 
+      
 
   mongo:
-    container_name: mongo
     image: mongo:6
     restart: always
     volumes:
-      - ./your_spotify_db:/data/db
+      - ./your_music_db:/data/db
 
   web:
-    image: yooooomi/your_spotify_client
+    image: rienafairefr/music_stats_client
     restart: always
     ports:
       - "3000:3000"
