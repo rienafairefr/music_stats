@@ -16,7 +16,7 @@ const loop = async (user: User) => {
 
   if (!user.accessToken) {
     logger.error(
-      `User ${user.username} has not access token, please relog to Spotify`,
+      `User ${user.username} has no access token, please relog`,
     );
     return;
   }

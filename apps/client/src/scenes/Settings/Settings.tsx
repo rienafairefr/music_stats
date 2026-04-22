@@ -22,7 +22,7 @@ import DeleteUser from "./DeleteUser";
 import Importer from "./Importer";
 import s from "./index.module.css";
 import PublicToken from "./PublicToken";
-import RelogToSpotify from "./RelogToSpotify";
+import RelogToProvider from "./RelogToProvider";
 import SetAdmin from "./SetAdmin";
 import SpotifyAccountInfos from "./SpotifyAccountInfos";
 import Timezone from "./Timezone";
@@ -86,7 +86,7 @@ export default function Settings() {
                   <SpotifyAccountInfos spotifyAccount={sme} />
                 )}
                 <DarkMode />
-                {!isPublic && <RelogToSpotify />}
+                {!isPublic && <RelogToProvider />}
                 {!isPublic && <Importer />}
                 {!isPublic && <PublicToken />}
               </Masonry>

@@ -173,7 +173,7 @@ From an admin account, go to the **Settings** page and hit the **Disable new reg
 
 > Songs don't seem to synchronize anymore.
 
-This can happen if you revoked access on your Spotify account. To re-sync the songs, go to settings and hit the **Relog to Spotify** button.
+This can happen if you revoked access on your Spotify account. To re-sync the songs, go to settings and hit the **Relog to Provider** button.
 
 > The web application is telling me it cannot retrieve global preferences.
 
